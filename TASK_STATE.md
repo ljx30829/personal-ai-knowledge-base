@@ -65,3 +65,8 @@
 - Dated operating state and resume instructions live under `projects/`.
 - Large artifacts and sensitive operational records stay in their original workspaces.
 - Relay/node status is historical and requires live revalidation; AI Global Trade OS is local-only and has an existing dirty worktree that must be preserved.
+
+
+## 2026-12-13 方法维护
+
+[增量复核与发送边界](knowledge/trade/foreign-trade-execution-runbook.md)。保留原稳定入口；旧开放变更的不同增补仍须在合并时保留。

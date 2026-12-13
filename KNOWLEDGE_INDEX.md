@@ -53,3 +53,8 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+
+## 2026-12-13 方法维护
+
+[增量复核与发送边界](knowledge/trade/foreign-trade-execution-runbook.md)。保留原稳定入口；旧开放变更的不同增补仍须在合并时保留。

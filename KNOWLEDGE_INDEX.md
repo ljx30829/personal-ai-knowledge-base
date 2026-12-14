@@ -53,3 +53,8 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+
+## 2026-12-14 可复用方法
+
+[ERP导入及页面验收](PROJECT_WECHAT_SALES_WORKBENCH.md) · [逐款策划与采集合并](PROJECT_ECOMMERCE_VISUAL.md) · [任务静默与网络验证](PROJECT_WINDOWS_STORAGE_DOWNLOAD.md)。沿原稳定入口增补，数字人与三平台入口保留。

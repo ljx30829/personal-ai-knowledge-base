@@ -65,3 +65,8 @@
 - Dated operating state and resume instructions live under `projects/`.
 - Large artifacts and sensitive operational records stay in their original workspaces.
 - Relay/node status is historical and requires live revalidation; AI Global Trade OS is local-only and has an existing dirty worktree that must be preserved.
+
+
+## 2026-12-15 方法接续
+
+[库存及审单验收](PROJECT_WECHAT_SALES_WORKBENCH.md) · [手机翻译交付](PROJECT_WHATSAPP_TRANSLATOR.md) · [系统与传输验证](PROJECT_WINDOWS_STORAGE_DOWNLOAD.md) · [补采快照](PROJECT_ECOMMERCE_VISUAL.md) · [研究表口径](PROJECT_MARKET_RESEARCH.md)。稳定原入口增补，数字人与三平台保持原路径。

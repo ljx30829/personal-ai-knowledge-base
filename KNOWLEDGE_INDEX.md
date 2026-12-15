@@ -53,3 +53,8 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+
+## 2026-12-15 方法接续
+
+[库存及审单验收](PROJECT_WECHAT_SALES_WORKBENCH.md) · [手机翻译交付](PROJECT_WHATSAPP_TRANSLATOR.md) · [系统与传输验证](PROJECT_WINDOWS_STORAGE_DOWNLOAD.md) · [补采快照](PROJECT_ECOMMERCE_VISUAL.md) · [研究表口径](PROJECT_MARKET_RESEARCH.md)。稳定原入口增补，数字人与三平台保持原路径。

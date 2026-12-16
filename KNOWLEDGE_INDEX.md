@@ -53,3 +53,8 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+
+## 2026-12-16 稳定方法接续
+
+[链接级图册与素材](PROJECT_ECOMMERCE_VISUAL.md) · [私有共享与空间归因](PROJECT_WINDOWS_STORAGE_DOWNLOAD.md) · [审单快照与调用归属](PROJECT_WECHAT_SALES_WORKBENCH.md)。增补原主入口，数字人与三平台入口保留；旧开放PR不同增补仍须保留。

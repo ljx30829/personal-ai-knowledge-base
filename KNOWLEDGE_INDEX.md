@@ -53,3 +53,8 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+
+## 2026-12-19 方法增补
+
+[目录清晰度](PROJECT_SITE_SEO.md) · [多语言会话验证](PROJECT_WHATSAPP_TRANSLATOR.md) · [高频日志迁移](PROJECT_WINDOWS_STORAGE_DOWNLOAD.md) · [分款资料交接](PROJECT_ECOMMERCE_VISUAL.md)

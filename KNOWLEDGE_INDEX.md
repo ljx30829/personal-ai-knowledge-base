@@ -53,3 +53,7 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+## 2026-12-20 方法增补
+
+[库存冲突时怎样复核待审订单](ECOMMERCE_AUTOMATION_QUICKSTART.md) · [口播试剪的跨行业对照](DIGITAL_HUMAN_QUICKSTART.md)

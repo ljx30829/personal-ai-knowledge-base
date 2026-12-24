@@ -55,3 +55,10 @@ next_review: 2026-08-11
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\docs`
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\output`
 
+
+## 2026-12-24 从零售比价到批发报价
+
+1. 在浏览器打开 [Lazada 印尼站](https://www.lazada.co.id/) 的公开商品页，记录日期、链接、选中规格、计价单位和币种。相同主图只作候选，按开合方式、骨数、包装数量复核。规格缺失就退回待核。
+2. 用本地表格按同一汇率折算单件价。零售价减成本只表示价差。使用 ocean-freight-estimator 复算箱规与目的地，再由 facebook-ads-expert 评估贡献，仅扣新增且由卖家承担的运费。历史运价需重询，缺报价时保留空值。
+3. 模型辅助整理文案，人工逐款对照图号。内部版保留成本，对客版单独导出，仅保留确认的起订量、币种和交付范围。抽查重图、隐藏列与文件名，发现串图就回退上一版重新导出。
+4. 本次仅验证本地工具和文档流程，CLI 用于校验文件，未用 MCP 或广告 API 改投放。店铺写入、内容外发和投放各需独立授权。未新增广告支出，第三方服务费未核。

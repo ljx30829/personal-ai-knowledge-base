@@ -53,3 +53,5 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+[2026-12-24 零售比价与批发报价复核](projects/ai-global-trade-os.md)

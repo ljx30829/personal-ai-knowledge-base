@@ -53,3 +53,5 @@
 - [视频来源卡：自动化 AI 大脑](sources/videos/douyin-7655909545654950769.md)
 
 最终验收不允许断链。
+
+[多角色剪辑交接与恢复](projects/workflow-atlas.md)

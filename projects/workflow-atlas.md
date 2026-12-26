@@ -48,3 +48,11 @@ next_review: 2026-11-12
 - 设计：`docs/superpowers/specs/2026-10-11-knowledge-vault-workflow-atlas-design.md`
 - 实施计划：`docs/superpowers/plans/2026-10-12-knowledge-vault-workflow-atlas.md`
 
+
+## 2026-12-26 数字商品下载权限验收
+
+适用于本机 WooCommerce 试卖前验收。配置含义见 [WooCommerce 数字商品指南](https://woocommerce.com/document/digital-downloadable-product-handling/)。以下是本地实测步骤。用 PHP 与 SQLite 运行隔离站，后台管理员配置测试 PDF、下载次数和有效期，浏览器以买家身份下单。仅模拟付款，无真实扣款。未使用专用 Skill、模型或外部支付 API，生产费用另核。
+
+1. 用独立测试订单验证付款前取消。买家不能获取文件。另一单模拟付款后逐次请求下载，核对文件可读、剩余次数逐次递减及超限拒绝。
+2. 再用两笔订单分别测试付款后撤销权限和模拟到期。重新访问原链接，核对拒绝结果及后台权限记录。用 CLI 保存去标识化的状态和时间，不记录可转发链接。
+3. 服务中断后先查订单与权限，再恢复本地服务，用新测试单重跑失败项。将正式收款、邮件送达与上线分别列为待验项。

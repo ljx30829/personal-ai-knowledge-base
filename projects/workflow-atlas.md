@@ -48,3 +48,11 @@ next_review: 2026-11-12
 - 设计：`docs/superpowers/specs/2026-10-11-knowledge-vault-workflow-atlas-design.md`
 - 实施计划：`docs/superpowers/plans/2026-10-12-knowledge-vault-workflow-atlas.md`
 
+
+## 2026-12-28 交接附件与实单复核
+
+跨团队交接运费表时，分别确认文件完整、算法可用和本票有据。公开参考 [Get-FileHash](https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash)。
+
+1. 在授权群内通过 Pachat 技能和 API 交接核算说明及结构化箱规表。回下载后用 CLI 对比每份原件和下载件的 SHA256。保留版本和比对结果。若不符，停用该版并从原件重新导出。
+2. 让接收方用整箱、尾箱和单件样品试算。分别标出缺失尺寸、毛重、最低收费、计费单位和末端派送。模型可整理缺项，浏览器按需查承运方原始报价。模拟通过只证明样例可算。
+3. 实单另核货代报价日期、路线、税费和到港或到门范围。缺依据就保留估算，避免重复加税。实际验证覆盖附件和模拟题，不含付款或送达。无需购买运单，接口费用依账户约定。核算授权与对外发送分开记录。

@@ -48,3 +48,9 @@ next_review: 2026-11-12
 - 设计：`docs/superpowers/specs/2026-10-11-knowledge-vault-workflow-atlas-design.md`
 - 实施计划：`docs/superpowers/plans/2026-10-12-knowledge-vault-workflow-atlas.md`
 
+
+## 2026-12-29 本机报价版本与恢复测试
+适用于多人交接前的单机试用。公开参考 [MDN 浏览器本地存储](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/localStorage)。本轮验证本机操作和模拟核价，未验证生产同步。
+1. 用测试资料建一条跟单，记录款式、数量、工艺、箱规和复核人。浏览器保存首版，修改数量或印刷后另存新版，对比单价、装箱和亏损提示。缺成本时标待核，不能按零成本放行。
+2. 导出备份，在隔离浏览器配置中导入，核对待办数、版本和缺项。重复导入应提示冲突。异常时先保留现场副本，再恢复最近通过核验的备份。换设备前单独检查数据迁移。
+3. CLI 可比对导出文件摘要，Pachat 技能用于内部交接。模型只整理缺项。测试不依赖生产 API 或 MCP，不触发投放费用。正式接入需另核接口计费、写入权限与发送审批，并用平台回执更新待办。

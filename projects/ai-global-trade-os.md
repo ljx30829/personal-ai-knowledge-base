@@ -55,3 +55,11 @@ next_review: 2026-08-11
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\docs`
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\output`
 
+
+## 2026-12-30 采购公告与进口记录复核
+
+目标是从公开资料筛出值得人工核验的企业。使用 factory-global-trade 组织任务，trade-public-procurement 和 trade-import-records 分查公告与历史进口，trade-evidence-review 复算。
+
+1. 浏览器查 [TED](https://ted.europa.eu/) 原公告和 [加拿大进口商目录](https://ised-isde.canada.ca/site/canadian-importers-database/en)。输入产品同义词、分类、年份和地区，分别留存采购中、已授标、历史进口三类结果。模型提取标段文字，人工核对产品和截止日。宽分类命中办公家具时，检查具体标段，剔除只买座椅的办公桌候选。
+2. 公开 API 分页保存查询条件与游标。CLI 按公告号和标段去重，比较总数与末页，再独立汇总月值核对年度值。断页时从最后完整页重放，保留原表与排除理由。复查重复页、空页、跨类误报后才替换筛选表。
+3. 进口商名称只作线索，另核主体、本人需求、联系方式归属和送达记录。公开查询及离线回放已测，未购买商业库。MCP 和广告实盘未接入。店铺写入、内容发布、销售发送和预算调整分别核授权及费用，模拟结果不能触发操作。

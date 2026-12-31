@@ -55,3 +55,11 @@ next_review: 2026-08-11
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\docs`
 - `E:\codex\worktrees\excluded product domain-trade-saas-stage0\output`
 
+
+## 2026-12-31 多语询盘回放
+
+本地接待演练用合成询盘检验数量、交期与印刷位置。参考 [WhatsApp Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api/) 区分本地模拟与平台传输。此轮没有接入消息 API 或 MCP，没有平台发送费用。
+
+1. 将产品、数量、单位、期限及缺失项写成预期表。浏览器在空白测试批次粘贴原文，首次运行保留自动抽取结果。若手填后通过，单列人工修正，原失败用例继续保留。
+2. 模型起草回复时只问缺项。印标位置不清时先索要标注图，确认后再问目的城市。改写语言、数字分隔符和单位，逐条检查有无遗漏或重复提问。
+3. 用 Impeccable 检查界面，CLI 保存桌面与手机截图，核对队列切换和草稿标识。失败时恢复测试副本并重放同一输入。接待演练仅验证本地行为，店铺写入、内容发布、消息发送、广告预算均须分别授权并核回执。

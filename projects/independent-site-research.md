@@ -57,3 +57,11 @@ next_review: 2026-08-11
 - `C:\Users\26014\Documents\独立站\customer-first-demand-screen-20260802.md`
 - `C:\Users\26014\Documents\独立站\micro-bakery-customer-pipeline-20260804.md`
 - [客户优先研究方法](../knowledge/commerce/customer-first-product-research.md)
+
+## 2027-01-01 多印位询价导出复测
+
+目标是让供应商能对同款不同印位分别报价。参考 [MDN 下载属性](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a#download)，以浏览器实际保存的文本为验收依据。
+
+1. 复制离线站点，用虚拟商品准备两种印位。先向同一印位添加两次，再切换印位添加一次。以款式、规格和印位区分行，检查同位累加提示及异位独立数量。备选方案须注明分别报价，不能合并成采购总量。
+2. 本次用 Chrome 在四种视口下载并用本地文件复核数量和位置。手机尺寸属于模拟。Impeccable 曾提示环境问题，不计为自动检测通过。CLI 可对照导出前后文本，模型只辅助改写说明，不替代文件核对。
+3. 若合行或漏项，恢复副本，保留失败草稿再复测。此离线步骤无需业务 API 或 MCP，无平台调用费。印刷能力须由供应商确认，店铺写入、内容上线、询价发送和投放各自另需授权与回执。
